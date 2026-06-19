@@ -1,0 +1,720 @@
+/* ====================================================================
+   JustHome — Theme Stylesheet (FIXED FOR ABOUT PAGE)
+   - White body with green shades
+   - Glass effect (frosted panels)
+   - Transparent elements
+   - Rounded corners on all images
+   - ALL SECTIONS have EQUAL SIZED elements
+   - Navbar FIXED at top (transparent)
+   - Footer transparent (no background)
+   - Carousel blur REMOVED
+   - Carousel text properly centered and styled
+   - ALL elements properly sized inside container
+   - Fully responsive
+   ==================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+
+:root{
+  /* ---- Color tokens ---- */
+  --jh-black:        #07100c;
+  --jh-black-soft:   #0d1812;
+  --jh-green-deep:   #0f3d24;
+  --jh-green:        #1f7a4d;
+  --jh-green-bright: #34d399;
+  --jh-white:        #f3f7f4;
+  --jh-muted:        #4a6b5a;
+  --jh-hairline:     rgba(52,211,153,0.18);
+
+  /* ---- Glass tokens ---- */
+  --glass-bg:         rgba(255,255,255,0.10);
+  --glass-bg-strong:  rgba(255,255,255,0.18);
+  --glass-border:     rgba(52,211,153,0.25);
+  --glass-blur:       blur(16px) saturate(160%);
+
+  /* ---- Type tokens ---- */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ---- Layout tokens ---- */
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  
+  /* ---- Fixed sizes ---- */
+  --section-padding: 3.5rem 0;
+  --card-height: 100%;
+  --image-height: 300px;
+  --carousel-image-height: 420px;
+  --navbar-height: 76px;
+  --container-max-width: 1320px;
+}
+
+/* ====================================================================
+   Reset / page ground — White with green shades
+   ==================================================================== */
+
+body{
+  background-color: #f2f8f5 !important;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(52,211,153,0.07) 0%, transparent 50%),
+    radial-gradient(circle at 90% 80%, rgba(31,122,77,0.06) 0%, transparent 50%);
+  color: #1a2e24;
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  min-height: 100vh;
+  position: relative;
+  padding-top: calc(var(--navbar-height) + 20px);
+}
+
+/* Faint blueprint grid + ambient green glow behind everything */
+body::before{
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(rgba(31,122,77,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31,122,77,0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+  pointer-events: none;
+}
+body::after{
+  content: "";
+  position: fixed;
+  top: -10%;
+  left: 50%;
+  width: 80vw;
+  height: 80vw;
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(52,211,153,0.10), transparent 65%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+h1, h2, h3, h4, h5, h6{
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #0d2b1e;
+  letter-spacing: -0.01em;
+}
+
+p, .lead, li, a{
+  font-family: var(--font-body);
+}
+p, .lead{ 
+  color: #2b4a3a; 
+}
+
+/* Eyebrow labels */
+span.text-muted{
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--jh-green-bright) !important;
+  margin-bottom: 0.5rem;
+}
+
+a{ 
+  color: var(--jh-green); 
+  text-decoration: none;
+  transition: color 0.2s var(--ease);
+}
+a:hover{ 
+  color: #0f3d24; 
+}
+
+::selection{ 
+  background: var(--jh-green); 
+  color: var(--jh-white); 
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible{
+  outline: 2px solid var(--jh-green-bright);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{ transition: none !important; animation: none !important; }
+}
+
+/* Container max width */
+.container{
+  max-width: var(--container-max-width);
+}
+
+/* ====================================================================
+   Navigation — FIXED at top, TRANSPARENT (no background)
+   ==================================================================== */
+
+/* Fix for navbar section - FIXED and TRANSPARENT */
+section.py-2.py-md-3{
+  padding: 0 !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  padding: 12px 20px 0 20px !important;
+  background: transparent !important;
+  transition: all 0.3s ease;
+}
+section.py-2.py-md-3 .container-fluid{
+  max-width: var(--container-max-width);
+  padding: 0;
+  margin: 0 auto;
+}
+section.py-2.py-md-3 .container-fluid .container-fluid{
+  padding: 0 !important;
+}
+
+nav.navbar{
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: none !important;
+  padding: 0.6rem 1.25rem;
+  width: 100%;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand{
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: #0d2b1e !important;
+  font-size: 1.5rem;
+}
+.navbar-brand::before{
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--jh-green-bright);
+  box-shadow: 0 0 12px 2px rgba(52,211,153,0.5);
+}
+
+.navbar-nav .nav-link{
+  color: #2b4a3a !important;
+  font-weight: 500;
+  position: relative;
+  padding: 0.4rem 0.2rem;
+  margin: 0 0.6rem;
+  transition: color 0.2s var(--ease);
+}
+.navbar-nav .nav-link::after{
+  content: "";
+  position: absolute;
+  left: 0; bottom: -2px;
+  width: 0%;
+  height: 2px;
+  background: var(--jh-green-bright);
+  transition: width 0.25s var(--ease);
+}
+.navbar-nav .nav-link:hover{ 
+  color: #0d2b1e !important; 
+}
+.navbar-nav .nav-link:hover::after{ 
+  width: 100%; 
+}
+.navbar-nav .nav-link.active{
+  color: var(--jh-green) !important;
+}
+.navbar-nav .nav-link.active::after{
+  width: 100%;
+}
+
+.navbar-toggler{
+  background: rgba(255,255,255,0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 8px;
+  border: 1px solid rgba(52,211,153,0.2);
+  padding: 0.5rem 0.75rem;
+}
+.navbar-toggler-icon{
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(7, 16, 12, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  filter: none !important;
+}
+.navbar-collapse{
+  background: transparent !important;
+  border-radius: var(--radius-md);
+}
+
+/* ====================================================================
+   Mobile Navigation - 3 Lines with Transparent Blur Background
+   ==================================================================== */
+
+@media (max-width: 991.98px){
+  /* Navbar background becomes glass blur on mobile */
+  section.py-2.py-md-3{
+    background: rgba(255,255,255,0.70) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-bottom: 1px solid rgba(52,211,153,0.10) !important;
+    padding: 8px 12px 0 12px !important;
+  }
+  
+  nav.navbar{
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  
+  .navbar-collapse{ 
+    background: rgba(255,255,255,0.85) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-radius: var(--radius-md);
+    padding: 0.75rem; 
+    margin-top: 0.5rem;
+    border: 1px solid rgba(52,211,153,0.12);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+  }
+  
+  .navbar-nav .nav-link{
+    padding: 0.6rem 0.8rem;
+    margin: 0.2rem 0;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+  }
+  
+  .navbar-nav .nav-link:hover{
+    background: rgba(52,211,153,0.08) !important;
+    border-radius: 8px;
+  }
+  
+  .navbar-nav .nav-link::after{
+    display: none;
+  }
+  
+  .navbar-toggler{
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(52,211,153,0.15);
+  }
+  
+  .navbar-toggler-icon{
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(7, 16, 12, 0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  }
+  
+  /* Show 3 lines (hamburger) on mobile */
+  .navbar-toggler{
+    display: flex !important;
+  }
+}
+
+/* ====================================================================
+   Hero / Mission Section with Video
+   ==================================================================== */
+
+section.py-5.d-flex.align-items-center.position-relative{
+  padding: var(--section-padding);
+  min-height: 70vh;
+}
+section.py-5.d-flex.align-items-center.position-relative .display-3{
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #0d2b1e;
+}
+section.py-5.d-flex.align-items-center.position-relative .display-3 .text-primary{
+  color: var(--jh-green-bright) !important;
+}
+section.py-5.d-flex.align-items-center.position-relative .lead{
+  font-size: 1.15rem;
+  color: #2b4a3a;
+}
+
+.video-wrapper{
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+.video-wrapper iframe{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: var(--radius-lg);
+}
+
+/* ====================================================================
+   Gallery / Showcase Section
+   ==================================================================== */
+
+section.py-5 .display-5{
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+section.py-5 .lead{
+  font-size: 1.15rem;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gallery-thumb{
+  border-radius: var(--radius-md) !important;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+.gallery-thumb:hover{
+  transform: scale(1.02);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+/* ====================================================================
+   CTA / Hero Section with Pattern
+   ==================================================================== */
+
+.bg-hero-pattern{
+  background: linear-gradient(135deg, rgba(31,122,77,0.05) 0%, rgba(52,211,153,0.10) 100%);
+  border: 1px solid rgba(52,211,153,0.10);
+  position: relative;
+  overflow: hidden;
+}
+.bg-hero-pattern .shadow-soft{
+  background: rgba(13,24,18,0.70);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(52,211,153,0.15);
+  border-radius: var(--radius-lg);
+}
+.bg-hero-pattern .display-4{
+  font-size: 2.8rem;
+}
+.bg-hero-pattern .display-4 .text-primary{
+  color: var(--jh-green-bright) !important;
+}
+.bg-hero-pattern .lead{
+  color: rgba(243,247,244,0.85);
+}
+
+/* ====================================================================
+   About Us Sections
+   ==================================================================== */
+
+section.py-5 .display-5{
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+section.py-5 .lead{
+  font-size: 1.15rem;
+}
+
+section.bg-light{
+  background: rgba(255,255,255,0.40) !important;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(52,211,153,0.08);
+}
+
+section .rounded-4{
+  border-radius: var(--radius-lg) !important;
+}
+section .shadow-sm{
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04) !important;
+}
+
+/* ====================================================================
+   Buttons
+   ==================================================================== */
+
+.btn{
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 999px !important;
+  transition: all 0.25s var(--ease);
+  padding: 0.7rem 2rem;
+  font-size: 1rem;
+}
+
+.btn-primary{
+  background: var(--jh-green);
+  border: none;
+  color: #fff;
+}
+.btn-primary:hover{
+  background: #0f3d24;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(31,122,77,0.3);
+  color: #fff;
+}
+
+.btn-outline-primary{
+  background: transparent;
+  border: 1px solid var(--jh-green);
+  color: var(--jh-green);
+}
+.btn-outline-primary:hover{
+  background: var(--jh-green);
+  border-color: transparent;
+  color: #fff !important;
+  box-shadow: 0 8px 24px rgba(31,122,77,0.3);
+  transform: translateY(-2px);
+}
+
+.btn-lg{
+  padding: 0.8rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+/* ====================================================================
+   Footer — TRANSPARENT (no background)
+   ==================================================================== */
+
+footer{
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: none !important;
+  margin-top: 2.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.footer-brand{
+  font-family: var(--font-display);
+  color: #0d2b1e !important;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+footer .footer-address p{ 
+  color: #2b4a3a; 
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+}
+footer .footer-address a{ 
+  color: var(--jh-green); 
+}
+
+footer h4{
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0d2b1e;
+  margin-bottom: 0.9rem;
+}
+
+footer .footer-link{
+  color: #2b4a3a !important;
+  transition: color 0.2s var(--ease);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+footer .footer-link:hover{ 
+  color: var(--jh-green) !important; 
+}
+
+footer .border-top{
+  border-color: rgba(52,211,153,0.10) !important;
+}
+
+footer svg.text-primary{ 
+  color: var(--jh-green) !important; 
+}
+
+footer .small,
+footer .small.text-muted{ 
+  color: #4a6b5a !important;
+  font-size: 0.85rem;
+}
+footer .text-muted{
+  color: #4a6b5a !important;
+}
+
+/* ====================================================================
+   Responsive Tweaks
+   ==================================================================== */
+
+@media (max-width: 1199.98px){
+  section.py-5.d-flex.align-items-center.position-relative .display-3{
+    font-size: 2.8rem;
+  }
+  .bg-hero-pattern .display-4{
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 991.98px){
+  :root{
+    --image-height: 260px;
+    --carousel-image-height: 380px;
+    --section-padding: 3rem 0;
+    --navbar-height: 72px;
+  }
+  body{ padding-top: calc(var(--navbar-height) + 15px); }
+  section.py-5.d-flex.align-items-center.position-relative .display-3{
+    font-size: 2.4rem;
+  }
+  .bg-hero-pattern .display-4{
+    font-size: 2.2rem;
+  }
+  section .display-5{
+    font-size: 2.4rem;
+  }
+  .gallery-thumb{
+    height: 180px;
+  }
+}
+
+@media (max-width: 767.98px){
+  :root{
+    --image-height: 220px;
+    --carousel-image-height: 340px;
+    --section-padding: 2.5rem 0;
+    --navbar-height: 64px;
+  }
+  body{ padding-top: calc(var(--navbar-height) + 12px); }
+  section.py-5.d-flex.align-items-center.position-relative .display-3{
+    font-size: 2rem;
+  }
+  section.py-5.d-flex.align-items-center.position-relative .lead{
+    font-size: 1rem;
+  }
+  .bg-hero-pattern .display-4{
+    font-size: 1.8rem;
+  }
+  section .display-5{
+    font-size: 2rem;
+  }
+  section .lead{
+    font-size: 1rem;
+  }
+  .btn-lg{
+    padding: 0.6rem 1.8rem;
+    font-size: 1rem;
+  }
+  .gallery-thumb{
+    height: 160px;
+  }
+  .navbar-brand{
+    font-size: 1.2rem;
+  }
+  nav.navbar{
+    padding: 0.4rem 0.8rem;
+  }
+  section.py-2.py-md-3{
+    padding: 6px 10px 0 10px !important;
+  }
+  footer{
+    padding: 1.5rem 0;
+  }
+  .footer-brand{
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 576px){
+  :root{
+    --radius-lg: 14px;
+    --radius-md: 10px;
+    --image-height: 200px;
+    --carousel-image-height: 300px;
+    --section-padding: 2rem 0;
+    --navbar-height: 60px;
+  }
+  body{ padding-top: calc(var(--navbar-height) + 10px); }
+  .container{ padding-left: 12px; padding-right: 12px; }
+  section.py-5.d-flex.align-items-center.position-relative .display-3{
+    font-size: 1.8rem;
+  }
+  .bg-hero-pattern .display-4{
+    font-size: 1.6rem;
+  }
+  section .display-5{
+    font-size: 1.8rem;
+  }
+  section .lead{
+    font-size: 0.9rem;
+  }
+  .btn-lg{
+    padding: 0.5rem 1.5rem;
+    font-size: 0.9rem;
+  }
+  .gallery-thumb{
+    height: 140px;
+  }
+  nav.navbar{
+    padding: 0.3rem 0.6rem;
+  }
+  .navbar-brand{
+    font-size: 1.1rem;
+  }
+  section.py-2.py-md-3{
+    padding: 4px 8px 0 8px !important;
+  }
+  footer{
+    padding: 1rem 0;
+    margin-top: 1.5rem;
+  }
+  .footer-brand{
+    font-size: 1.2rem;
+  }
+  footer .footer-address p,
+  footer .footer-link{
+    font-size: 0.85rem;
+  }
+  .bg-hero-pattern .shadow-soft{
+    padding: 1.5rem !important;
+  }
+}
+
+/* ====================================================================
+   Utility Classes
+   ==================================================================== */
+
+.glass{
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+}
+.glass-strong{
+  background: var(--glass-bg-strong);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+}
+.bg-transparent{ background: transparent !important; }
+.rounded-4{ border-radius: var(--radius-lg) !important; }
+.shadow-soft{ box-shadow: 0 8px 30px rgba(0,0,0,0.04); }
+
+/* ====================================================================
+   Image corner fix — all images get rounded corners
+   ==================================================================== */
+
+img{
+  border-radius: var(--radius-md) !important;
+}
+.rounded-4 img{
+  border-radius: var(--radius-lg) !important;
+}
+.img-fluid.rounded{
+  border-radius: var(--radius-md) !important;
+}

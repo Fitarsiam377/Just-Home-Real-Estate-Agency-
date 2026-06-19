@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JustHome | Bangladeshi Real Estate</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (এইটা যোগ করলাম লাভ আইকনের জন্য) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Font Awesome (optional for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="container px-3 px-lg-4">
+
+  <!-- ========== NAVIGATION ========== -->
+  <section class="py-2 py-md-3">
+    <nav class="navbar navbar-expand-lg p-0">
+      <div class="container-fluid px-0">
+       <img src="assets/WhatsApp_Image_2026-06-19_at_12.06.34_AM-removebg-preview.png" alt="JustHome Logo" class="navbar-brand" style="height: 70px; width: auto;">
+        <button class="navbar-toggler ms-auto border-0" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNavbar" aria-controls="portfolioNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="portfolioNavbar">
+          <ul class="navbar-nav text-center">
+            <li class="nav-item mx-2"><a class="nav-link fw-semibold" href="./index.html">Home</a></li>
+            <li class="nav-item mx-2"><a class="nav-link fw-semibold" href="./about.html">About</a></li>
+            <li class="nav-item mx-2"><a class="nav-link fw-semibold" href="./projects.html">Projects</a></li>
+            <li class="nav-item mx-2"><a class="nav-link fw-semibold" href="./service.html">Services</a></li>
+            <li class="nav-item mx-2"><a class="nav-link fw-semibold" href="./contact.html">Contact</a></li>
+            <li class="nav-item mx-2"><a class="nav-link fw-semibold" href="./Faqs.html">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </section>
+
+  <!-- ===== HERO CAROUSEL ===== -->
+<div class="row g-4 align-items-stretch">
+  <!-- Left Column: Image -->
+  <div class="col-12 col-lg-6">
+    <div class="h-100 overflow-hidden rounded-3 shadow-none">
+      <img src="assets/cover.jpg" alt="Real Estate Property" class="w-100 h-100" style="object-fit: cover; min-height: 350px; box-shadow: none;">
+    </div>
+  </div>
+
+  <!-- Right Column: Carousel -->
+  <div class="col-12 col-lg-6">
+    <div class="h-100 shadow-none">
+      <section class="h-100 position-relative">
+        <div class="carousel slide h-100 text-center border-0" data-bs-ride="carousel" data-bs-interval="1000" id="carouselExampleCaptions" style="box-shadow: none;">
+          
+          <div class="carousel-inner h-100 rounded-3 overflow-hidden" style="box-shadow: none;">
+            
+            <!-- Slide 1 -->
+            <div class="carousel-item h-100" style="background-image: url('building.png'); background-size: cover; background-position: center;">
+              <div class="position-relative h-100 d-flex align-items-center" style="z-index: 2; padding: 2rem 1.5rem; background: transparent;">
+                <div class="row justify-content-center w-100 mx-0">
+                  <div class="col-11 col-md-10">
+                  
+                    <h2 class="fw-bold display-6" style="color: #ffffff; text-shadow: none !important;">Get Started Today</h2>
+                    <p class="px-2 fw-bold" style="font-size: 1.05rem; color: #ffffff; text-shadow: none !important;">Browse verified apartments, houses and plots across Dhaka, all in one place.</p>
+                    <div class="d-grid gap-2 col-8 col-sm-6 mx-auto">
+                      <a class="btn rounded-pill py-2 fw-bold" style="background: #34d399; border: none; color: #ffffff; font-weight: 700; box-shadow: none !important;" href="./projects.html">Browse Us</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item h-100 active" style="background-image: url('assets/realimage 4.jpg'); background-size: cover; background-position: center;">
+              <div class="position-relative h-100 d-flex align-items-center" style="z-index: 2; padding: 2rem 1.5rem; background: transparent;">
+                <div class="row justify-content-center w-100 mx-0">
+                  <div class="col-11 col-md-10">
+                   
+                    <h2 class="fw-bold display-6" style="color: #ffffff; text-shadow: none !important;">It's Super Easy</h2>
+                    <p class="px-2 fw-bold" style="font-size: 1.05rem; color: #ffffff; text-shadow: none !important;">Search by location and budget, schedule a visit, and move in. Our team handles the paperwork so you don't have to.</p>
+                    <div class="d-grid gap-2 col-8 col-sm-6 mx-auto">
+                      <a class="btn rounded-pill py-2 fw-bold" style="background: #34d399; border: none; color: #ffffff; font-weight: 700; box-shadow: none !important;" href="./contact.html">Book a Visit</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Indicators - Dots only (Shadows Removed) -->
+          <div class="carousel-indicators" style="background: none;">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-label="Slide 1" style="box-shadow: none !important; border: none;"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2" style="box-shadow: none !important; border: none;"></button>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+    <!-- ===== VIDEO + IMAGE: VIRTUAL TOUR ===== -->
+    <section class="py-5">
+      <div class="row justify-content-center text-center mb-4">
+        <div class="col-lg-8">
+          <span class="text-muted">Take a closer look</span>
+          <h2 class="display-6 fw-bold mb-2">Walk Through a Listing</h2>
+          <p class="lead">Preview real units before you visit, photos on one side, a full video tour on the other.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="media-block">
+            <div id="carouselExampleIndicators" class="carousel slide h-100" data-bs-ride="carousel">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                  <img src="assets/realimage3.png" alt="Modern apartment building" class="w-100">
+                </div>
+                <div class="carousel-item h-100">
+                  <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=400&fit=crop&crop=center" alt="Luxury home exterior" class="w-100">
+                </div>
+                <div class="carousel-item h-100">
+                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop&crop=center" alt="Interior living room" class="w-100">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="media-block">
+            <iframe src="https://www.youtube.com/embed/uySn1BZiWWs?si=Kw93CB6ra1GRfVCO" title="Property walkthrough video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="w-100" style="min-height:300px;"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED PROPERTIES (একবারই রাখলাম) ===== -->
+    <div class="py-4">
+      <div class="row g-4">
+        <!-- PROPERTIES -->
+        <div class="col-lg-9">
+          <h2 class="section-title mb-3">FEATURED PROPERTIES</h2>
+          <div class="row g-3">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=500&auto=format&fit=crop" alt="Enclave Purbachal" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">CALL FOR PRICE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Enclave Purbachal</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">LAND SHARING FLAT</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Purbachal, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1700</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">AP</div>
+                      <div><div class="co-name">Adisiya Properties Ltd.</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=500&auto=format&fit=crop" alt="Ryan's Salma Noor Palace" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">CALL FOR PRICE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Ryan's Salma Noor Palace</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Uttara, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1696</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">RP</div>
+                      <div><div class="co-name">Ryan Property LTD</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=500&auto=format&fit=crop" alt="Bastu Shaily Matrichaya" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">CALL FOR PRICE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Bastu Shaily Matrichaya</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> West Dhanmondi, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1305</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">BS</div>
+                      <div><div class="co-name">Bastu Shaily Housing Ltd.</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=500&auto=format&fit=crop" alt="SSG Siddiquis Legacy" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">CALL FOR PRICE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">SSG Siddiquis Legacy</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Road 9A, Dhanmondi, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1800</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">SSG</div>
+                      <div><div class="co-name">SSG Properties</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=500&auto=format&fit=crop" alt="Green Valley" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">CALL FOR PRICE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Green Valley</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Block I, Bashundhara R/A, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1950</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">GV</div>
+                      <div><div class="co-name">Green Valley Builders</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=500&auto=format&fit=crop" alt="Dreamway Amantu Billah" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">TK. 2.99 CR.</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Dreamway Amantu Billah, Park View</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Mirpur Section 10, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1450</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">DH</div>
+                      <div><div class="co-name">Dreamway Holdings Ltd.</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 7 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1615529162924-f8605388461d?q=80&w=500&auto=format&fit=crop" alt="Skyline Heights" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">CALL FOR PRICE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Skyline Heights</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Gulshan, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">04</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">04</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">2100</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">SH</div>
+                      <div><div class="co-name">Skyline Developers</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 8 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=500&auto=format&fit=crop" alt="Maple Residence" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">TK. 4.20 CRORE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Maple Residence</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">APARTMENT/FLATS</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Banani, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">03</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">1600</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">MR</div>
+                      <div><div class="co-name">Maple Builders Ltd.</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 9 -->
+            <div class="col-md-4">
+              <div class="property-card" style="border-radius: 0; overflow: hidden; position: relative;">
+                <div class="pc-media" style="border-radius: 0; position: relative;">
+                  <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=500&auto=format&fit=crop" alt="Azure Villa" class="w-100" style="border-radius: 0;">
+                  <span class="pc-compare"><i class="bi bi-plus-lg"></i> Compare</span>
+                  <span class="pc-fav" style="position: absolute; top: 12px; right: 12px; background: white; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15); z-index: 2; transition: all 0.3s ease;"><i class="bi bi-heart" style="font-size: 18px; color: #e74c3c;"></i></span>
+                  <span class="pc-price">TK. 8.50 CRORE</span>
+                </div>
+                <div class="pc-body">
+                  <div class="d-flex justify-content-between align-items-start gap-1">
+                    <p class="pc-title">Azure Villa</p>
+                    <span class="badge-sale">SALE</span>
+                  </div>
+                  <span class="badge-type">DUPLEX/VILLA</span>
+                  <div class="pc-location"><i class="bi bi-geo-alt-fill"></i> Bashundhara R/A, Dhaka</div>
+                  <div class="pc-specs">
+                    <div class="pc-spec"><span class="lbl">BEDROOMS</span><span class="val">05</span></div>
+                    <div class="pc-spec"><span class="lbl">BATHS</span><span class="val">05</span></div>
+                    <div class="pc-spec"><span class="lbl">SIZE (SQ.FT)</span><span class="val">3200</span></div>
+                  </div>
+                  <div class="pc-footer">
+                    <div class="d-flex align-items-center gap-2">
+                      <div class="co-logo">AV</div>
+                      <div><div class="co-name">Azure Estates</div><div class="co-sub">REAL ESTATE COMPANY</div></div>
+                    </div>
+                    <a href="#" class="view-link">View &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="col-lg-3">
+          <!-- Partner card -->
+          <div class="partner-card" style="border-radius: 0;">
+            <span class="partner-tag">EXCLUSIVE PARTNER PROJECT</span>
+            <div>
+              <div class="partner-title">Imagine Westwood</div>
+              <div class="partner-loc">Bashundhara R/A, Dhaka</div>
+              <span class="partner-size-lbl">APARTMENT SIZE</span>
+              <div class="partner-size-val">2,768 <small>Sq.Ft.</small></div>
+            </div>
+            <div class="partner-foot">
+              <div class="verified"><i class="bi bi-patch-check-fill"></i> VERIFIED LEGALITY</div>
+              <button class="btn-inquire" style="border-radius: 0;">INQUIRE &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Recently Added -->
+          <div class="recent-box" style="border-radius: 0;">
+            <div class="recent-tabs">
+              <span class="tab-active">RECENTLY ADDED</span>
+              <span class="tab-muted">LATEST LISTINGS</span>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=200&auto=format&fit=crop" alt="SEL Taruchaya" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name">SEL Taruchaya</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Uttara, Dhaka</div>
+                <div class="r-price">৳23,000 /mo</div>
+              </div>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=200&auto=format&fit=crop" alt="None" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name">None</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Uttara, Dhaka</div>
+                <div class="r-price">৳22,000 /mo</div>
+              </div>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?q=80&w=200&auto=format&fit=crop" alt="Nasira Khanam" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name">Nasira Khanam</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Dhanmondi, Dhaka</div>
+                <div class="r-price">৳40,000 /mo</div>
+              </div>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=200&auto=format&fit=crop" alt="NM Property" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name">NM (Property)</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Bogra, Dhaka</div>
+                <div class="r-price">৳15 /mo</div>
+              </div>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=200&auto=format&fit=crop" alt="Navana Silverdale" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name"><span class="badge-sale-sm">SALE</span>Navana Silverdale</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Bashabo, Dhaka</div>
+                <div class="r-price">৳78.10 Lac/total</div>
+              </div>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?q=80&w=200&auto=format&fit=crop" alt="Portico Proyash" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name"><span class="badge-sale-sm">SALE</span>Portico Proyash</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Agargaon, Dhaka</div>
+                <div class="r-price">Call For Price</div>
+              </div>
+            </div>
+            <div class="recent-item">
+              <div class="r-thumb"><img src="https://images.unsplash.com/photo-1599809275671-b5942cabc7a2?q=80&w=200&auto=format&fit=crop" alt="Wadud tower" class="w-100" style="border-radius: 0;"></div>
+              <div>
+                <p class="r-name"><span class="badge-sale-sm">SALE</span>Wadud tower</p>
+                <div class="r-loc"><i class="bi bi-geo-alt-fill"></i> Mirpur, Dhaka</div>
+                <div class="r-price">Call For Price</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GALLERY: FEATURED PROPERTIES ===== -->
+    <section class="py-5">
+      <div class="row justify-content-center text-center mb-3 mb-md-5">
+        <div class="col-lg-8 col-xxl-7">
+          <span class="text-muted">Showcase</span>
+          <h2 class="display-5 fw-bold mb-3">Featured Properties</h2>
+          <p class="lead">A snapshot of homes currently available across Dhaka, updated as new listings come in.</p>
+        </div>
+      </div>
+      <div class="carousel slide" data-bs-ride="carousel" data-bs-interval="1000" id="portfolioCarousel">
+        <div class="carousel-inner">
+          <!-- Slide 1 (Active) -->
+          <div class="carousel-item active">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=250&fit=crop&crop=center" alt="Modern house" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Lakeview Residence</h6>
+                    <div class="text-muted small">Gulshan, Dhaka &middot; 3 bed, 2 bath</div>
+                    <p class="mt-2 small">Bright, open-plan apartment with a lake-facing balcony and covered parking.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=400&h=250&fit=crop&crop=center" alt="Luxury villa" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Banani Garden Villa</h6>
+                    <div class="text-muted small">Banani, Dhaka &middot; 4 bed, 3 bath</div>
+                    <p class="mt-2 small">Detached villa with a private garden, rooftop terrace and 24-hour security.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=250&fit=crop&crop=center" alt="Apartment building" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Uttara Heights</h6>
+                    <div class="text-muted small">Uttara, Dhaka &middot; 2 bed, 2 bath</div>
+                    <p class="mt-2 small">Mid-rise apartment block close to schools, with a lift and backup generator.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=250&fit=crop&crop=center" alt="Modern interior" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Dhanmondi Court</h6>
+                    <div class="text-muted small">Dhanmondi, Dhaka &middot; 3 bed, 2 bath</div>
+                    <p class="mt-2 small">Renovated interior with a fitted kitchen, steps from the lake walkway.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&h=250&fit=crop&crop=center" alt="Kitchen design" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Mirpur Family Flat</h6>
+                    <div class="text-muted small">Mirpur, Dhaka &middot; 3 bed, 2 bath</div>
+                    <p class="mt-2 small">Spacious family flat with a modern kitchen and dedicated children's play area.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=400&h=250&fit=crop&crop=center" alt="Exterior design" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Bashundhara Residence</h6>
+                    <div class="text-muted small">Bashundhara R/A, Dhaka &middot; 4 bed, 3 bath</div>
+                    <p class="mt-2 small">Corner unit with extra natural light and dedicated visitor parking.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=400&h=250&fit=crop&crop=center" alt="Modern apartment" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">SSG Siddiquis Legacy</h6>
+                    <div class="text-muted small">Dhanmondi, Dhaka &middot; 3 bed, 3 bath</div>
+                    <p class="mt-2 small">Premium apartment with modern amenities and prime location.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&h=250&fit=crop&crop=center" alt="Green Valley" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Green Valley</h6>
+                    <div class="text-muted small">Bashundhara R/A, Dhaka &middot; 3 bed, 3 bath</div>
+                    <p class="mt-2 small">Spacious apartment with green surroundings and modern facilities.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100" style="border-radius: 0;">
+                  <img class="card-img-top" src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=400&h=250&fit=crop&crop=center" alt="Azure Villa" style="border-radius: 0;">
+                  <div class="card-body text-center">
+                    <h6 class="fw-bold">Azure Villa</h6>
+                    <div class="text-muted small">Bashundhara R/A, Dhaka &middot; 5 bed, 5 bath</div>
+                    <p class="mt-2 small">Luxury duplex villa with premium finishes and spacious layout.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+        <!-- ডটস (ইন্ডিকেটর) সম্পূর্ণ রিমুভ করা হয়েছে -->
+      </div>
+    </section>
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="py-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <div class="pe-lg-5"><img alt="Modern apartment exterior" class="img-fluid feature-img" src="assets/realimage.png" style="border-radius: 0;"></div>
+        </div>
+        <div class="col-md-6">
+          <div class="ps-lg-5 mt-4 mt-lg-0">
+            <span class="text-muted">Features</span>
+            <h2 class="display-6 fw-bold">Why Choose JustHome</h2>
+            <p>Everything you need to rent or buy with confidence, without the usual back-and-forth.</p>
+            <ul class="list-unstyled">
+              <li class="d-flex align-items-center mb-3">
+                <div class="text-primary me-3">
+                  <svg class="bi bi-check-circle-fill" fill="currentColor" height="24" viewbox="0 0 16 16" width="24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path></svg>
+                </div>Every listing is verified before it goes live
+              </li>
+              <li class="d-flex align-items-center mb-3">
+                <div class="text-primary me-3">
+                  <svg class="bi bi-check-circle-fill" fill="currentColor" height="24" viewbox="0 0 16 16" width="24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path></svg>
+                </div>No hidden brokerage fees
+              </li>
+              <li class="d-flex align-items-center mb-3">
+                <div class="text-primary me-3">
+                  <svg class="bi bi-check-circle-fill" fill="currentColor" height="24" viewbox="0 0 16 16" width="24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"></path></svg>
+                </div>Local support team in Dhaka, seven days a week
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <!-- ========== FOOTER — uses theme colors (transparent, blends with body) ========== -->
+  <footer class="py-4">
+    <div class="container">
+      <div class="row pt-4 mb-4 mb-lg-5">
+        <div class="col-12 col-lg-4 mb-4 mb-lg-0">
+          <div class="footer-brand mb-3">JustHome</div>
+          <div class="footer-address">
+            <p class="mb-1"><strong>JustHome Real Estate</strong></p>
+            <p class="mb-1">House #12, Road #5, Block #C</p>
+            <p class="mb-1">Banani, Dhaka 1213, Bangladesh</p>
+            <p class="mb-1">Tel: +880 2-1234567</p>
+            <p class="mb-0"><a class="text-decoration-none" href="mailto:info@justhome.com.bd">info@justhome.com.bd</a></p>
+          </div>
+          <div class="border-top mt-3 d-lg-none"></div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Quick Links</h4>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a class="footer-link" href="./index.html">Home</a></li>
+            <li class="mb-1"><a class="footer-link" href="./about.html">About</a></li>
+            <li class="mb-1"><a class="footer-link" href="./projects.html">Properties</a></li>
+            <li class="mb-1"><a class="footer-link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Useful Info</h4>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a class="footer-link" href="#">How it Works</a></li>
+            <li class="mb-1"><a class="footer-link" href="#">FAQ</a></li>
+            <li class="mb-0"><a class="footer-link" href="#">Contacts</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>My Account</h4>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a class="footer-link" href="#">Get Help</a></li>
+            <li class="mb-1"><a class="footer-link" href="#">My Visits</a></li>
+            <li class="mb-1"><a class="footer-link" href="#">Saved Properties</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4>Socials</h4>
+          <ul class="list-unstyled">
+            <li class="mb-1">
+              <a class="footer-link" href="#"><svg class="bi bi-pinterest text-primary me-2" fill="currentColor" height="18" viewBox="0 0 16 16" width="18" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0z"></path></svg> Pinterest</a>
+            </li>
+            <li class="mb-1">
+              <a class="footer-link" href="#"><svg class="bi bi-twitter text-primary me-2" fill="currentColor" height="18" viewBox="0 0 16 16" width="18" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"></path></svg> Twitter</a>
+            </li>
+            <li class="mb-0">
+              <a class="footer-link" href="#"><svg class="bi bi-facebook text-primary me-2" fill="currentColor" height="18" viewBox="0 0 16 16" width="18" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"></path></svg> Facebook</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-top d-lg-none"></div>
+      <div class="d-block d-lg-flex justify-content-between py-3 py-lg-2">
+        <div class="small mb-2 mb-lg-0 text-muted">
+          © 2026 JustHome Real Estate. All rights reserved.
+        </div>
+        <div class="small">
+          <a class="d-block d-lg-inline text-muted ms-lg-2 mb-2 mb-lg-0" href="#">Privacy Policy</a>
+          <a class="d-block d-lg-inline text-muted ms-lg-2" href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div> <!-- container end -->
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
